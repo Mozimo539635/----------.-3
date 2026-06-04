@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fake Store — Каталог</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="header-container"></div>
+    <main>
+      <section
+        class="filter-section"
+        style="display: flex; gap: 15px; flex-wrap: wrap"
+      >
+        <select id="category-select">
+          <option value="all">Все категории</option>
+        </select>
+        <select id="sort-select">
+          <option value="default">Сортировка: По умолчанию</option>
+          <option value="price-asc">Цена: По возрастанию</option>
+          <option value="price-desc">Цена: По убыванию</option>
+          <option value="title-asc">Название: А-Я</option>
+        </select>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Поиск товаров..."
+          style="
+            padding: 10px 20px;
+            font-size: 14px;
+            background-color: #ffffff;
+            border: 1px solid #e6e1da;
+            color: #1a1a1a;
+            outline: none;
+            flex: 1;
+            min-width: 200px;
+          "
+        />
+      </section>
+      <div class="catalog-grid" id="catalog-container"></div>
+    </main>
+    <script type="module" src="js/catalog.js"></script>
+  </body>
+</html>
